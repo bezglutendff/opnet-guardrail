@@ -1,0 +1,175 @@
+{
+    "functions": [
+        {
+            "name": "getSummary",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "scoreNow",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "avgRisk",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "blockedActions",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "warningActions",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "activeApprovals",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "stalePermits",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getPolicy",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "hourlyCapSats",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "maxApprovals",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "strictMode",
+                    "type": "BOOL"
+                }
+            ]
+        },
+        {
+            "name": "getExposuresCount",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "count",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getExposure",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "spenderId",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "tokenId",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "allowanceSats",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "risk",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "lastSeenBlock",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getSimulationsCount",
+            "type": "Function",
+            "inputs": [],
+            "outputs": [
+                {
+                    "name": "count",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "getSimulation",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": [
+                {
+                    "name": "scenarioId",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "result",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "reasonCode",
+                    "type": "UINT256"
+                }
+            ]
+        },
+        {
+            "name": "runFullScan",
+            "type": "Function",
+            "inputs": [],
+            "outputs": []
+        },
+        {
+            "name": "emergencyLockdown",
+            "type": "Function",
+            "inputs": [],
+            "outputs": []
+        },
+        {
+            "name": "setPolicy",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "hourlyCapSats",
+                    "type": "UINT256"
+                },
+                {
+                    "name": "maxApprovals",
+                    "type": "UINT8"
+                },
+                {
+                    "name": "strictMode",
+                    "type": "BOOL"
+                }
+            ],
+            "outputs": []
+        },
+        {
+            "name": "revokeExposure",
+            "type": "Function",
+            "inputs": [
+                {
+                    "name": "index",
+                    "type": "UINT256"
+                }
+            ],
+            "outputs": []
+        }
+    ],
+    "events": []
+}

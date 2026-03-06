@@ -1,6 +1,6 @@
 /**
- * Deploy SatEscrow contract to OPNet testnet.
- * Run: cd frontend && node deploy-contract.mjs
+ * Deploy GuardRail contract to OPNet testnet.
+ * Run: node deploy-contract.mjs
  */
 import { Wallet, TransactionFactory } from '@btc-vision/transaction';
 import { networks } from '@btc-vision/bitcoin';
@@ -8,7 +8,7 @@ import { JSONRpcProvider } from 'opnet';
 import fs from 'fs';
 
 const network = networks.testnet;
-const WASM_PATH = '../contracts/build/SatEscrow.wasm';
+const WASM_PATH = './contracts/build/GuardRail.wasm';
 
 async function main() {
   // Use wallet #1 as deployer
