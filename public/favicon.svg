@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GuardRail favicon">
+  <defs>
+    <linearGradient id="guardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091122" />
+      <stop offset="100%" stop-color="#10203A" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#guardBg)" />
+  <path d="M32 12l17 6v12c0 11-6.8 19.6-17 24-10.2-4.4-17-13-17-24V18l17-6z" fill="#6ED2FF" opacity="0.95" />
+  <path d="M32 20l9.5 3.4v7.3c0 6.7-3.9 11.8-9.5 14.7-5.6-2.9-9.5-8-9.5-14.7v-7.3L32 20z" fill="#0E1E35" />
+  <rect x="28" y="29" width="8" height="9" rx="1.8" fill="#FF627F" />
+  <path d="M30 29v-2.2a2 2 0 114 0V29" fill="none" stroke="#FF627F" stroke-width="2" stroke-linecap="round" />
+</svg>
